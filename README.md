@@ -14,6 +14,7 @@ Flutter · Dart · Riverpod · Hive · Firebase
 ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Riverpod](https://img.shields.io/badge/Riverpod-state-0F766E)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -36,6 +37,14 @@ Flutter · Dart · Riverpod · Hive · Firebase
 </p>
 
 > **What this is, and is not.** Pulse is a self-reflection and tracking tool for work-related stress. It does not diagnose or treat anything, it is not a substitute for professional advice, and the app itself states that it provides wellness insights only and is not medical advice. This repository describes the software engineering, not health outcomes.
+
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying Pulse](https://futurewatch.co/contact?type=product&ref=pulse) or email [rehan@futurewatch.co](mailto:rehan@futurewatch.co). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
